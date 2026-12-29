@@ -1,10 +1,10 @@
 /* TEAM */
-Owner: Permanent Links
-Site: https://permanentlinks.github.io
+Owner: O.A. Permalinks
+Site: https://oapermalinks.github.io
 
 /* THANKS */
 Website generator: Ritchey SWG
 
 /* SITE */
-Last update: 2026/12/24
+Last update: 2026/12/29
 Standards: HTML5, CSS3, Javascript
